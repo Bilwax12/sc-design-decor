@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S&C DESIGN DÉCOR | Luxe & Excellence 2026</title>
+
+<!-- SEO -->
+<meta name="description" content="S&C Design Décor transforme vos événements en expériences luxueuses et inoubliables.">
+<meta name="keywords" content="Décoration mariage, graduation, gala, anniversaire, Haïti, S&C Design">
+<meta name="author" content="S&C DESIGN DÉCOR">
+
+<!-- Favicon -->
+<link rel="icon" href="logo.png">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Montserrat:wght@300;400;500;700&family=Playfair+Display:wght@600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Animation -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<style>
+:root{
+--gold:#D4AF37;
+--gold-light:#f3d67c;
+--dark:#050505;
+--white:#ffffff;
+--overlay:rgba(0,0,0,.82);
+--glass:rgba(255,255,255,.05);
+--gradient:linear-gradient(135deg,#B8860B,#D4AF37,#f3d67c);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#000;
+color:#fff;
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+z-index:999;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,.92);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(212,175,55,.2);
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:24px;
+font-weight:900;
+letter-spacing:3px;
+text-decoration:none;
+color:var(--gold);
+}
+
+.nav-links{
+display:flex;
+gap:15px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#fff;
+font-size:12px;
+font-weight:700;
+text-transform:uppercase;
+letter-spacing:2px;
+padding:10px 16px;
+transition:.4s;
+border:1px solid transparent;
+}
+
+.nav-links a:hover{
+color:var(--gold);
+border-color:var(--gold);
+background:rgba(212,175,55,.08);
+}
+
+.menu-btn{
+display:none;
+font-size:28px;
+color:var(--gold);
+cursor:pointer;
+}
+
+.mobile-menu-active{
+display:flex !important;
+flex-direction:column;
+position:absolute;
+top:80px;
+left:0;
+width:100%;
+background:rgba(0,0,0,.97);
+padding:20px 0;
+text-align:center;
+border-top:1px solid rgba(212,175,55,.2);
+}
+
+.mobile-menu-active li{
+margin:12px 0;
+}
+
+/* GLOBAL SECTION */
+section{
+min-height:100vh;
+padding:120px 9%;
+position:relative;
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+display:flex;
+align-items:center;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:var(--overlay);
+}
+
+.container{
+position:relative;
+z-index:2;
+width:100%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title h2{
+font-family:'Playfair Display',serif;
+font-size:42px;
+color:var(--gold);
+text-transform:uppercase;
+letter-spacing:4px;
+}
+
+.gold-line{
+width:90px;
+height:2px;
+background:var(--gradient);
+margin:16px auto;
+}
+
+/* HERO */
+.hero{
+background:url('travay4.jpg') center/cover fixed;
+text-align:center;
+}
+
+.staff-avatar{
+width:190px;
+height:190px;
+border-radius:50%;
+padding:5px;
+background:var(--gradient);
+margin:0 auto 30px;
+box-shadow:0 0 45px rgba(212,175,55,.35);
+}
+
+.staff-avatar img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:50%;
+border:5px solid #000;
+}
+
+.hero h1{
+font-family:'Cinzel',serif;
+font-size:clamp(40px,8vw,82px);
+letter-spacing:8px;
+color:var(--gold);
+}
+
+.hero p{
+font-family:'Dancing Script',cursive;
+font-size:clamp(24px,4vw,40px);
+margin-top:15px;
+}
+
+.hero-btns{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:16px 28px;
+text-decoration:none;
+font-weight:700;
+letter-spacing:2px;
+transition:.4s;
+}
+
+.btn-gold{
+background:var(--gradient);
+color:#000;
+}
+
+.btn-outline{
+border:1px solid var(--gold);
+color:#fff;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+/* SERVICES */
+#services{
+background:url('travay6.jpg') center/cover fixed;
+}
+
+.serv-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.serv-card{
+background:var(--glass);
+backdrop-filter:blur(12px);
+padding:45px 30px;
+text-align:center;
+border:1px solid rgba(212,175,55,.12);
+transition:.5s;
+}
+
+.serv-card:hover{
+transform:translateY(-10px);
+border-color:var(--gold);
+}
+
+.serv-card i{
+font-size:45px;
+margin-bottom:20px;
+color:var(--gold);
+}
+
+.serv-card h3{
+font-family:'Cinzel',serif;
+margin-bottom:15px;
+color:var(--gold-light);
+}
+
+/* STATS */
+.stats{
+margin-top:70px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.stat-box{
+background:rgba(255,255,255,.03);
+padding:30px;
+text-align:center;
+border:1px solid rgba(255,255,255,.05);
+}
+
+.stat-box h3{
+font-size:42px;
+color:var(--gold);
+margin-bottom:10px;
+}
+
+/* GALLERY */
+#gallery{
+background:url('travay2.jpg') center/cover fixed;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:18px;
+}
+
+.gallery-card{
+position:relative;
+overflow:hidden;
+height:380px;
+}
+
+.gallery-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:1s;
+}
+
+.gallery-overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.75);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+opacity:0;
+transition:.5s;
+padding:20px;
+}
+
+.gallery-card:hover img{
+transform:scale(1.1);
+}
+
+.gallery-card:hover .gallery-overlay{
+opacity:1;
+}
+
+.gallery-overlay h4{
+font-family:'Playfair Display',serif;
+font-size:28px;
+color:var(--gold);
+margin-bottom:10px;
+}
+
+/* TESTIMONIAL */
+#testimonials{
+background:url('travay5.jpg') center/cover fixed;
+}
+
+.testimonial-box{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(15px);
+padding:50px;
+text-align:center;
+border:1px solid rgba(212,175,55,.15);
+}
+
+.testimonial-box p{
+font-size:20px;
+line-height:1.9;
+color:#ddd;
+}
+
+.testimonial-box h4{
+margin-top:25px;
+color:var(--gold);
+}
+
+/* CONTACT */
+#contact{
+background:url('travay1.jpg') center/cover fixed;
+}
+
+.contact-box{
+max-width:850px;
+margin:auto;
+padding:50px;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(20px);
+border:1px solid rgba(212,175,55,.18);
+}
+
+.form-row{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+margin-bottom:20px;
+}
+
+input,
+textarea,
+select{
+width:100%;
+padding:18px;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+color:#fff;
+outline:none;
+transition:.4s;
+font-size:15px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+border-color:var(--gold);
+background:rgba(212,175,55,.05);
+}
+
+.btn-send{
+width:100%;
+padding:20px;
+background:var(--gradient);
+border:none;
+font-weight:800;
+font-size:14px;
+letter-spacing:3px;
+cursor:pointer;
+transition:.4s;
+margin-top:10px;
+}
+
+.btn-send:hover{
+letter-spacing:5px;
+}
+
+/* ABOUT */
+#about{
+background:url('travay3.jpg') center/cover fixed;
+}
+
+.about-box{
+max-width:850px;
+margin:auto;
+text-align:center;
+background:rgba(255,255,255,.03);
+padding:60px;
+backdrop-filter:blur(12px);
+}
+
+.about-box p{
+line-height:2;
+font-size:18px;
+color:#ddd;
+}
+
+/* FOOTER */
+footer{
+background:#000;
+padding:50px 20px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.05);
+}
+
+.socials{
+margin-bottom:20px;
+}
+
+.socials a{
+width:50px;
+height:50px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+border:1px solid var(--gold);
+color:var(--gold);
+margin:0 10px;
+text-decoration:none;
+transition:.4s;
+}
+
+.socials a:hover{
+background:var(--gold);
+color:#000;
+}
+
+.footer-links{
+margin:25px 0;
+}
+
+.footer-links a{
+text-decoration:none;
+color:#ccc;
+margin:0 12px;
+font-size:14px;
+}
+
+.footer-links a:hover{
+color:var(--gold);
+}
+
+.whatsapp-float{
+position:fixed;
+right:20px;
+bottom:20px;
+width:65px;
+height:65px;
+border-radius:50%;
+background:#25D366;
+color:#fff;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:34px;
+text-decoration:none;
+z-index:999;
+box-shadow:0 0 20px rgba(37,211,102,.5);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.nav-links{
+display:none;
+position:absolute;
+top:80px;
+left:0;
+width:100%;
+background:rgba(0,0,0,.96);
+padding:20px 0;
+flex-direction:column;
+text-align:center;
+}
+
+.nav-links.mobile-menu-active{
+display:flex !important;
+}
+
+.nav-links li{
+margin:10px 0;
+}
+
+.nav-links li{
+margin:10px 0;
+}
+
+.menu-btn{
+display:block;
+}
+
+.form-row{
+grid-template-columns:1fr;
+}
+
+.section-title h2{
+font-size:30px;
+}
+
+.about-box,
+.contact-box,
+.testimonial-box{
+padding:35px 25px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<a href="#" class="logo">S&C DESIGN</a>
+
+<ul class="nav-links">
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Galerie</a></li>
+<li><a href="#testimonials">Avis</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#about">À propos</a></li>
+</ul>
+
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="overlay"></div>
+<div class="container">
+
+<div class="staff-avatar animate__animated animate__zoomIn">
+<img src="staff.jpg" alt="S&C Design">
+</div>
+
+<h1 class="animate__animated animate__fadeInUp">S&C DESIGN DÉCOR</h1>
+<p class="animate__animated animate__fadeInUp">L'art de sublimer vos émotions</p>
+
+<div class="hero-btns">
+<a href="#contact" class="btn btn-gold">RÉSERVER</a>
+<a href="#gallery" class="btn btn-outline">VOIR NOS RÉALISATIONS</a>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="overlay"></div>
+<div class="container">
+
+<div class="section-title">
+<h2>Nos Services</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="serv-grid">
+
+<div class="serv-card scroll-reveal">
+<i class="fas fa-ring"></i>
+<h3>Mariage Royal</h3>
+<p>Décoration élégante et luxueuse pour rendre votre union inoubliable.</p>
+</div>
+
+<div class="serv-card scroll-reveal">
+<i class="fas fa-graduation-cap"></i>
+<h3>Graduation Élite</h3>
+<p>Une ambiance prestigieuse pour célébrer votre réussite.</p>
+</div>
+
+<div class="serv-card scroll-reveal">
+<i class="fas fa-champagne-glasses"></i>
+<h3>Événements Privés</h3>
+<p>Anniversaires, galas, baby showers et célébrations exclusives.</p>
+</div>
+
+<div class="serv-card scroll-reveal">
+<i class="fas fa-dove"></i>
+<h3>Hommage & Dignité</h3>
+<p>Un décor sobre, raffiné et respectueux pour honorer vos proches.</p>
+</div>
+
+</div>
+
+<div class="stats">
+<div class="stat-box scroll-reveal">
+<h3>250+</h3>
+<p>Événements Réalisés</p>
+</div>
+
+<div class="stat-box scroll-reveal">
+<h3>98%</h3>
+<p>Clients Satisfaits</p>
+</div>
+
+<div class="stat-box scroll-reveal">
+<h3>5★</h3>
+<p>Qualité Premium</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<div class="overlay"></div>
+<div class="container">
+
+<div class="section-title">
+<h2>Réalisations</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery-grid">
+
+<div class="gallery-card scroll-reveal">
+<img src="travay1.jpg" alt="Décoration 1">
+<div class="gallery-overlay">
+<h4>Signature S&C</h4>
+<p>L’élégance dans chaque détail.</p>
+<p>✨ Chaque création est une œuvre d’art unique et raffinée.</p>
+</div>
+</div>
+
+<div class="gallery-card scroll-reveal">
+<img src="travay2.jpg" alt="Décoration 2">
+<div class="gallery-overlay">
+<h4>Éclat Blanc</h4>
+<p>Pureté et raffinement.</p>
+<p>🤍 Une ambiance lumineuse qui inspire la paix et l’élégance.</p>
+</div>
+</div>
+
+<div class="gallery-card scroll-reveal">
+<img src="travay3.jpg" alt="Décoration 3">
+<div class="gallery-overlay">
+<h4>Luxe Royal</h4>
+<p>Une ambiance majestueuse.</p>
+<p>👑 Le luxe authentique pour des moments inoubliables.</p>
+</div>
+</div>
+
+<div class="gallery-card scroll-reveal">
+<img src="travay4.jpg" alt="Décoration 4">
+<div class="gallery-overlay">
+<h4>Golden Night</h4>
+<p>Un univers chic et moderne.</p>
+<p>🌙 L’alliance parfaite entre modernité et élégance nocturne.</p>
+</div>
+</div>
+
+<div class="gallery-card scroll-reveal">
+<img src="travay5.jpg" alt="Décoration 5">
+<div class="gallery-overlay">
+<h4>Art Floral</h4>
+<p>Créativité sans limite.</p>
+<p>🌸 Des compositions florales qui donnent vie à vos rêves.</p>
+</div>
+</div>
+
+<div class="gallery-card scroll-reveal">
+<img src="travay6.jpg" alt="Décoration 6">
+<div class="gallery-overlay">
+<h4>Modernisme</h4>
+<p>Design haut de gamme.</p>
+<p>⚡ Une touche moderne pour un rendu professionnel et sophistiqué.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section id="testimonials">
+<div class="overlay"></div>
+<div class="container">
+
+<div class="section-title">
+<h2>Ce que disent nos clients</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="testimonial-box scroll-reveal">
+<p>
+“ S&C Design Décor a complètement transformé notre mariage.
+Le résultat était magique, élégant et professionnel. ”
+</p>
+<h4>— Famille Jean Baptiste</h4>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="overlay"></div>
+<div class="container">
+
+<div class="section-title">
+<h2>Réservez Votre Événement</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="contact-box scroll-reveal">
+<form id="scForm" onsubmit="return false;">
+
+<div class="form-row">
+<input type="text" id="nom" placeholder="Nom complet" required>
+<input type="tel" id="tel" placeholder="Téléphone" required>
+</div>
+
+<div class="form-row">
+<input type="date" id="date" required>
+<input type="text" id="lieu" placeholder="Lieu de l'événement" required>
+</div>
+
+<select id="service" onchange="toggleAutre()">
+<option value="Mariage Royal">Mariage Royal</option>
+<option value="Graduation Élite">Graduation Élite</option>
+<option value="Événement Privé">Événement Privé</option>
+<option value="Hommage & Dignité">Hommage & Dignité</option>
+<option value="Autre">Autre</option>
+</select>
+
+<input type="text" id="autreService" placeholder="Précisez votre événement" style="display:none;margin-top:15px;">
+
+<textarea id="message" rows="5" placeholder="Décrivez votre vision..." style="margin-top:20px"></textarea>
+
+<button id="sendBtn" type="button" class="btn-send">
+ENVOYER MA DEMANDE
+</button>
+
+</form>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="overlay"></div>
+<div class="container">
+
+<div class="about-box scroll-reveal">
+
+<div class="section-title">
+<h2>L'Âme de S&C Design</h2>
+<div class="gold-line"></div>
+</div>
+
+<p>
+S&C Design Décor transforme chaque événement en une expérience visuelle
+luxueuse et mémorable. Notre mission est de créer des décors raffinés,
+modernes et émotionnels afin d'offrir à chaque client une célébration
+unique et exceptionnelle.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="socials">
+<a href="https://wa.me/50942112639"><i class="fab fa-whatsapp"></i></a>
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+
+<div class="footer-links">
+<a href="#services">Services</a>
+<a href="#gallery">Galerie</a>
+<a href="#contact">Contact</a>
+</div>
+
+<p>
+© 2026 S&C DESIGN DÉCOR — Tous droits réservés.
+</p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/50942112639" class="whatsapp-float">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+// =====================
+// SCROLL REVEAL
+// =====================
+ScrollReveal().reveal('.scroll-reveal', {
+  delay: 200,
+  distance: '50px',
+  origin: 'bottom',
+  duration: 1200,
+  reset: false
+});
+
+// =====================
+// MOBILE MENU FIX (FULL)
+// =====================
+window.addEventListener('DOMContentLoaded', () => {
+
+  const menuBtn = document.querySelector('.menu-btn');
+  const navLinks = document.querySelector('.nav-links');
+
+  if(menuBtn && navLinks){
+
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('mobile-menu-active');
+    });
+
+    // close menu when clicking link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('mobile-menu-active');
+      });
+    });
+  }
+
+  const sendBtn = document.getElementById('sendBtn');
+  if(sendBtn) sendBtn.addEventListener('click', sendMessage);
+});
+
+// =====================
+// SERVICE "AUTRE" FIX
+// =====================
+function toggleAutre(){
+  const service = document.getElementById('service');
+  const autre = document.getElementById('autreService');
+
+  if(!service || !autre) return;
+
+  if(service.value === 'Autre'){
+    autre.style.display = 'block';
+  } else {
+    autre.style.display = 'none';
+    autre.value = '';
+  }
+}
+
+// =====================
+// SUCCESS POPUP
+// =====================
+function showPopup(){
+  const popup = document.createElement('div');
+  popup.innerHTML = `
+  <div style="position:fixed;inset:0;background:rgba(0,0,0,.75);display:flex;justify-content:center;align-items:center;z-index:99999;">
+    <div style="background:#111;border:1px solid #D4AF37;padding:30px;text-align:center;border-radius:12px;max-width:320px;">
+      <h2 style="color:#D4AF37;font-family:Cinzel;">Succès</h2>
+      <p style="color:#fff;margin-top:10px;">Demande envoyée avec succès</p>
+      <button onclick="this.parentElement.parentElement.remove()" style="margin-top:20px;padding:10px 18px;background:#D4AF37;border:none;font-weight:bold;cursor:pointer;">
+        OK
+      </button>
+    </div>
+  </div>`;
+
+  document.body.appendChild(popup);
+  setTimeout(()=>popup.remove(),3000);
+}
+
+// =====================
+// SOUND
+// =====================
+function playSuccessSound(){
+  try{
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+
+    osc.type='sine';
+    osc.frequency.value=880;
+    gain.gain.value=0.1;
+
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+
+    osc.start();
+
+    setTimeout(()=>{
+      osc.stop();
+      ctx.close();
+    },250);
+
+  }catch(e){}
+}
+
+// =====================
+// SEND WHATSAPP (STABLE)
+// =====================
+function sendMessage(){
+
+  const nom = document.getElementById('nom').value.trim();
+  const tel = document.getElementById('tel').value.trim();
+  const date = document.getElementById('date') ? document.getElementById('date').value : '';
+  const lieu = document.getElementById('lieu').value.trim();
+  const service = document.getElementById('service').value;
+  const autre = document.getElementById('autreService') ? document.getElementById('autreService').value.trim() : '';
+  const message = document.getElementById('message').value.trim();
+
+  if(!nom || !tel || !lieu){
+    alert('Veuillez remplir les champs obligatoires.');
+    return;
+  }
+
+  const finalService = (service === 'Autre' && autre) ? autre : service;
+
+  const phone = '50942112639';
+
+  const text =
+`S&C DESIGN DÉCOR - DEMANDE OFFICIELLE
+
+`+
+`👤 Nom : ${nom}
+`+
+`📞 Téléphone : ${tel}
+`+
+`📅 Date : ${date}
+`+
+`📍 Lieu : ${lieu}
+`+
+`🎉 Service : ${finalService}
+`+
+`📝 Message : ${message}
+
+`+
+`Merci pour votre confiance !`;
+
+  const url = 'https://api.whatsapp.com/send?phone=' + phone + '&text=' + encodeURIComponent(text);
+
+  try{
+    playSuccessSound();
+    showPopup();
+
+    setTimeout(()=>{
+      const win = window.open(url,'_blank');
+      if(!win) window.location.href = url;
+    },1000);
+
+  }catch(e){
+    window.location.href = url;
+  }
+}
+
+</script>
+
+</body>
+</html>
